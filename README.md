@@ -8,7 +8,7 @@ Built with Next.js (App Router) and TypeScript. No database, environment variabl
 
 ## Run locally
 
-Requires Node.js 20.9 or newer.
+Requires Node.js 22.
 
 ```bash
 npm install
