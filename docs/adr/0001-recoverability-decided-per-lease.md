@@ -1,0 +1,3 @@
+# Recoverability is decided per lease, not per bill
+
+Lu Pacific's BRD stamps a single cost type (CAM/NNN, General or Capital) on each vendor bill before posting. But the same cost can be recoverable from one tenant and excluded under another's lease, and master vendor contracts put several buildings on one bill. So the approved Cost Type is set per bill line, as the building's default, and each tenant's share is worked out at reconciliation from that tenant's lease clauses. Capital and recoverability are separate flags, not three exclusive types, because leases may let a landlord amortize capital work into CAM.
